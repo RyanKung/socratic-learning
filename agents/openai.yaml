@@ -1,0 +1,4 @@
+interface:
+  display_name: "Socratic Learning"
+  short_description: "Learn through sourced courses and Chrome-interactive PDFs"
+  default_prompt: "Use $socratic-learning to create a complete introductory course from textbooks or university sources as a shareable PDF with offline interaction in Chrome, then teach it through progressive worked examples and guided practice."
